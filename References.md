@@ -1,0 +1,1 @@
+http://www.slideshare.net/null0x00/ntfs-forensics
